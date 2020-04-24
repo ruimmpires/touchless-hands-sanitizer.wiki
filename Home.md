@@ -9,6 +9,7 @@ Create a home-made touchless hands sanitizer
 * [unbranded for 12€](https://www.banggood.com/150ML-Automatic-Soap-Dispenser-IR-Infrared-Sensor-Foam-Liquid-Dispenser-Waterproof-Hand-Washer-p-1659656.html?akmClientCountry=PT&rmmds=cart_middle_products&cur_warehouse=CN)
 ## Spray
 * [F1303 for 37€](https://www.banggood.com/F1303-Induction-Touchless-Hand-Disinfection-Machine-Wall-mounted-Alcohol-Mist-Spray-Cleaner-Hand-Hygiene-Automatic-Sensor-Hand-Cleaner-p-1642329.html?rmmds=search&cur_warehouse=CN)
+![](https://github.com/ruimmpires/touchless-hands-sanitizer/blob/master/existing_sanitizer_unbranded.png)
 
 # Idea
 * use existing manual spray
