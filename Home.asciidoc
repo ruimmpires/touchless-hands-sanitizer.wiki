@@ -1,7 +1,7 @@
 Welcome to the touchless-hands-sanitizer wiki!
 
 **Objective:**
-Create a home-made 
+Create a home-made touchless hands sanitizer 
 
 **Existing products**
 **Foam, can these be repurposed for sanitizer? Probably.**
@@ -10,3 +10,5 @@ Create a home-made
 
 **Spray**
 * [F1303 for 37€](https://www.banggood.com/F1303-Induction-Touchless-Hand-Disinfection-Machine-Wall-mounted-Alcohol-Mist-Spray-Cleaner-Hand-Hygiene-Automatic-Sensor-Hand-Cleaner-p-1642329.html?rmmds=search&cur_warehouse=CN)
+
+**Idea**
