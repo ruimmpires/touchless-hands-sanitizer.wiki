@@ -6,6 +6,8 @@
 * MQTT info sent to my mosquitto
 
 ![3rd iteration](https://github.com/ruimmpires/touchless-hands-sanitizer/blob/master/3rd_iteration.png)
+[More picts and a video](https://photos.app.goo.gl/xFHYm7xSxEVYp6DX7)
+
 
 # drawbacks, may be improved in a new iteration
 * not that easy to refill
