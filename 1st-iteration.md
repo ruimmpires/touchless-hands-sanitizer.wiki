@@ -3,8 +3,9 @@
 * aquarium motor 
 * nozzle from a garden sprayer
 * pipes
+[1st iteration parts](https://github.com/ruimmpires/touchless-hands-sanitizer/blob/master/1st_iteration.png)
 
-[some picts here](https://photos.app.goo.gl/xFHYm7xSxEVYp6DX7)
+[some detailed picts here](https://photos.app.goo.gl/xFHYm7xSxEVYp6DX7)
 
 ## Drawbacks:
 * not the most common pieces
