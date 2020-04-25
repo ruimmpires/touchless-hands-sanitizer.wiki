@@ -1,4 +1,4 @@
-# using an old stuff around
+# using old stuff around
 * computer charger
 * aquarium motor 
 * nozzle from a garden sprayer
